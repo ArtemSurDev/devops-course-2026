@@ -15,7 +15,6 @@
   community.docker.docker_container:
     name: "{{ app_container_name }}"
     image: "{{ app_image }}:{{ app_tag }}"
-    platform: linux/amd64
     state: started
     restart_policy: unless-stopped
     published_ports:
